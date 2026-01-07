@@ -1,0 +1,27 @@
+# Python dependencies for Kernel Compilation
+# ==========================================
+
+# Core dependencies
+torch>=2.0.0
+triton>=2.1.0
+numpy>=1.20.0
+
+# CuteDSL (NVIDIA CUTLASS 3.x)
+nvidia-cutlass>=3.0.0
+
+# Optional: DeepGEMM (from DeepSeek)
+# Install from: https://github.com/deepseek-ai/DeepGEMM
+# deep-gemm>=0.1.0
+
+# Testing
+pytest>=7.0.0
+pytest-benchmark>=4.0.0
+
+# Development
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.0.0
+
+# Optional: For visualization
+# matplotlib>=3.5.0
+# pandas>=1.4.0
